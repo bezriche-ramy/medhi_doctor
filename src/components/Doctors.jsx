@@ -14,7 +14,7 @@ const Doctors = () => {
   const doctors = [
     {
       id: 1,
-      image: "/public/Generated Image September 05, 2025 - 7_35PM.jpeg",
+      image: "/Generated Image September 05, 2025 - 7_35PM.jpeg",
       nameKey: "drBezriche",
       specialtyKey: "drBezricheSpecialty",
       experienceKey: "experience8",
