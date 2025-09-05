@@ -1,0 +1,284 @@
+/* Doctors Section Styles */
+.doctors {
+  padding: 5rem 0;
+  background: white;
+}
+
+.doctors-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.doctors-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.doctors-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2c5282;
+  margin-bottom: 1rem;
+}
+
+.doctors-subtitle {
+  font-size: 1.3rem;
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.doctor-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(49, 130, 206, 0.1);
+}
+
+.doctor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-image {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+.doctor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 70%;
+  transition: transform 0.3s ease;
+}
+
+.doctor-card:hover .doctor-image img {
+  transform: scale(1.05);
+}
+
+.doctor-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(49, 130, 206, 0.8), rgba(66, 153, 225, 0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.doctor-card:hover .doctor-overlay {
+  opacity: 1;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  background: white;
+  color: #3182ce;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  transform: translateY(20px);
+  opacity: 0;
+}
+
+.doctor-card:hover .social-link {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.social-link:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+.social-link:nth-child(2) {
+  transition-delay: 0.2s;
+}
+
+.social-link:hover {
+  background: #3182ce;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.doctor-info {
+  padding: 2rem;
+  text-align: center;
+}
+
+.doctor-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2c5282;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-specialty {
+  font-size: 1.1rem;
+  color: #3182ce;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-experience {
+  font-size: 0.95rem;
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.doctor-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.rating-stars {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.rating-number {
+  font-weight: 600;
+  color: #2c5282;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
+.appointment-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #3182ce 0%, #4299e1 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(49, 130, 206, 0.3);
+}
+
+.appointment-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(49, 130, 206, 0.4);
+}
+
+/* RTL Support */
+[dir="rtl"] .doctors-header,
+.rtl-lang .doctors-header {
+  text-align: center;
+}
+
+[dir="rtl"] .doctors-title,
+[dir="rtl"] .doctors-subtitle,
+[dir="rtl"] .doctor-name,
+[dir="rtl"] .doctor-specialty,
+[dir="rtl"] .doctor-experience,
+.rtl-lang .doctors-title,
+.rtl-lang .doctors-subtitle,
+.rtl-lang .doctor-name,
+.rtl-lang .doctor-specialty,
+.rtl-lang .doctor-experience {
+  font-family: 'Arabic UI Text', 'Al Bayan', 'Traditional Arabic', 'Segoe UI', sans-serif;
+}
+
+[dir="rtl"] .doctor-info,
+.rtl-lang .doctor-info {
+  text-align: center;
+}
+
+[dir="rtl"] .section-badge,
+.rtl-lang .section-badge {
+  flex-direction: row-reverse;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .doctors {
+    padding: 3rem 0;
+  }
+  
+  .doctors-container {
+    padding: 0 1rem;
+  }
+  
+  .doctors-title {
+    font-size: 2.5rem;
+  }
+  
+  .doctors-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .doctors-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 100%;
+  }
+  
+  .doctor-image {
+    height: 280px;
+  }
+  
+  .doctor-info {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctors-title {
+    font-size: 2rem;
+  }
+  
+  .doctor-card {
+    border-radius: 16px;
+  }
+  
+  .doctor-image {
+    height: 250px;
+  }
+  
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .appointment-btn {
+    padding: 0.875rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
